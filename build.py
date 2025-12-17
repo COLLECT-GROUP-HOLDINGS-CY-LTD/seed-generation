@@ -9,7 +9,7 @@ def build_app():
     """Build application for different operating systems"""
 
     print("Installing dependencies...")
-    subprocess.run([sys.executable, "-m", "pip", "install", "pyinstaller"])
+    subprocess.run([sys.executable, "-m", "pip", "install", "pyinstaller", "pyperclip"])
 
     system = platform.system()
     app_name = "SeedGenerator"
